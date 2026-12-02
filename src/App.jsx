@@ -9,6 +9,7 @@ import Workshops from './pages/Workshops';
 import Sponsors from './pages/Sponsors';
 import FAQ from './pages/FAQ';
 import Contact from './pages/Contact';
+import Team from './pages/Team';
 import NotFound from './pages/NotFound';
 // Developer-only, so its extra components load only when /lab is opened.
 const Lab = lazy(() => import('./pages/Lab'));
@@ -26,6 +27,7 @@ function App() {
           <Route path="/sponsors" element={<Sponsors />} />
           <Route path="/faq" element={<FAQ />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/team" element={<Team />} />
           <Route path="/lab" element={<Suspense fallback={null}><Lab /></Suspense>} />
           <Route path="*" element={<NotFound />} />
         </Routes>
