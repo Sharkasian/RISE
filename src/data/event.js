@@ -37,7 +37,6 @@ export const EVENT = {
 
 export const NAV_LINKS = [
   { name: 'Schedule', path: '/schedule' },
-  { name: 'Speakers', path: '/speakers' },
   { name: 'Expo', path: '/expo' },
   { name: 'Workshops', path: '/workshops' },
   { name: 'Sponsors', path: '/sponsors' },

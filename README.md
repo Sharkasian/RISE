@@ -45,7 +45,6 @@ Page text is in `src/pages/`. Keep these data lists empty until details are conf
 | File | Constant | Use |
 |------|----------|-----|
 | `src/data/schedule.js` | `SCHEDULE` | Renders confirmed sessions as a timed HTML schedule |
-| `src/pages/Speakers.jsx` | `SPEAKERS` | Shows confirmed speakers |
 | `src/pages/Sponsors.jsx` | `SPONSORS` | Shows sponsor logos |
 | `src/pages/Sponsors.jsx` | `TIERS_CONFIRMED` | Set to `true` to publish the sponsorship level table |
 | `src/data/team.js` | `TEAM_MEMBERS` | Adds team profiles with approved names, roles, and optional emails |

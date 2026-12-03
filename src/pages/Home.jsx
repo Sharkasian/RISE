@@ -23,7 +23,6 @@ const PROGRAM = [
   {
     title: 'Talks and panels',
     text: 'Research groups and companies present their work, and speakers from research and industry take questions from the audience.',
-    link: { to: '/speakers', label: 'Speakers' },
   },
   {
     title: 'Workshops',
@@ -235,7 +234,7 @@ const Home = () => {
               <li key={p.title}>
                 <h3>{p.title}</h3>
                 <p>{p.text}</p>
-                <Link to={p.link.to} className="arrow-link">{p.link.label}</Link>
+                {p.link && <Link to={p.link.to} className="arrow-link">{p.link.label}</Link>}
               </li>
             ))}
           </ul>
